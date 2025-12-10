@@ -36,21 +36,14 @@ pip install -r requirements.txt
 
 - Configure environment
 cp .env.example .env
-# Edit .env and add your GROQ_API_KEY
 
 - Add your PDFs
 mkdir pdfs
-# Copy your PDF files to the pdfs folder
 
 Running the Application
 Web UI (Recommended):
 
 streamlit run app.py
-
-
-Command Line:
-
-Bash
 
 # Process PDFs
 python main.py process
