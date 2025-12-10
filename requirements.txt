@@ -1,0 +1,17 @@
+pymupdf
+faiss-cpu
+langchain==1.0.5
+langchain-community==0.4.1
+langchain-groq
+langchain-core
+sentence-transformers
+Pillow
+torch
+torchvision
+transformers
+accelerate
+python-dotenv
+pix2tex
+torchvision
+torchaudio
+streamlit
